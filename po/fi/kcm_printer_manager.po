@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: add-printer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-12 18:30+0000\n"
-"PO-Revision-Date: 2026-02-25 19:11+0200\n"
+"PO-Revision-Date: 2026-11-05 11:10+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -324,6 +324,10 @@ msgid ""
 "discovery requires this system’s firewall to allow through the “mdns” "
 "service, or be disabled."
 msgstr ""
+"Yritä uudelleen napsauttamalla <interface>Virkistä</interface> tai valitse "
+"luettelosta asetettava valinta.<nl/><nl/>Huom! Tulostimen automaattinen "
+"löytäminen vaatii, että järjestelmän palomuuri päästää läpi ”mdns”-palvelun "
+"tai on poistettu käytöstä."
 
 #: ui/FindPrinter.qml:238
 #, kde-format
@@ -686,20 +690,16 @@ msgid "Make/Model is required. Choose \"Select\" to pick Make/Model"
 msgstr "Merkki ja malli vaaditaan. Valitse se painamalla ”Valitse”"
 
 #: ui/PrinterSettings.qml:137
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Configuring %1, please wait…"
+#, kde-format
 msgctxt "@info:status Printer class/group"
 msgid "Configuring group, please wait…"
-msgstr "Määritetään %1, odota…"
+msgstr "Määritetään ryhmää, odota…"
 
 #: ui/PrinterSettings.qml:139
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Configuring %1, please wait…"
+#, kde-format
 msgctxt "@info:status"
 msgid "Configuring printer, please wait…"
-msgstr "Määritetään %1, odota…"
+msgstr "Määritetään tulostinta, odota…"
 
 #: ui/PrinterSettings.qml:182
 #, kde-format

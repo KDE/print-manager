@@ -1,0 +1,92 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.printmanager\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-20 00:48+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/plasmoid/FullRepresentation.qml:49 src/plasmoid/main.qml:61
+msgid "Printers"
+msgstr "Printerlar"
+
+#: src/plasmoid/FullRepresentation.qml:49
+msgid "Printer Groups"
+msgstr "Printer guruhlari"
+
+#: src/plasmoid/FullRepresentation.qml:83 src/plasmoid/main.qml:82
+msgid "No printers have been configured or discovered"
+msgstr "Heç qanday printer sozlanmagan yoki aniqlanmagan"
+
+#: src/plasmoid/FullRepresentation.qml:83
+msgid "No matches"
+msgstr "Mos keluvçilar topilmadi"
+
+#: src/plasmoid/main.qml:66
+msgid "There is one print job in the queue"
+msgid_plural "There are %1 print jobs in the queue"
+msgstr[0] "Navbatda bitta çop etiş vazifasi bor"
+msgstr[1] "Navbatda %1 ta çop etiş vazifasi bor"
+
+#: src/plasmoid/main.qml:75
+msgctxt "Printing document name with printer name"
+msgid "Printing %1 with %2"
+msgstr "%1 ni %2 bilan çop etiş"
+
+#: src/plasmoid/main.qml:77
+msgctxt "Printing with printer name"
+msgid "Printing with %1"
+msgstr "%1 bilan çop etiş"
+
+#: src/plasmoid/main.qml:80
+msgid "Print queue is empty"
+msgstr "Çop etiş navbati böş"
+
+#: src/plasmoid/main.qml:89 src/plasmoid/PrinterDelegate.qml:70
+msgctxt "Number of active print jobs"
+msgid "%1"
+msgstr "%1"
+
+#: src/plasmoid/main.qml:119
+msgid "&Configure Printers…"
+msgstr "&Printerlarni sozlaş…"
+
+#: src/plasmoid/PrinterDelegate.qml:51
+msgctxt "@action:button"
+msgid "Resume"
+msgstr "Davom ettiriş"
+
+#: src/plasmoid/PrinterDelegate.qml:51
+msgctxt "@action:button"
+msgid "Pause"
+msgstr "Pauza"
+
+#: src/plasmoid/PrinterDelegate.qml:77
+msgid "Configure Printer…"
+msgstr "Printerni sozlaş…"
+
+#: src/plasmoid/PrinterDelegate.qml:82
+msgid "View Print Queue"
+msgstr "Çop etiş navbatini köriş"
+
+#: src/plasmoid/PrinterDelegate.qml:157
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: src/plasmoid/PrinterDelegate.qml:192
+msgctxt "Number of additional print jobs"
+msgid "%1 more job"
+msgid_plural "%1 more jobs"
+msgstr[0] "yana %1 ta vazifa"
+msgstr[1] "yana %1 ta vazifa"

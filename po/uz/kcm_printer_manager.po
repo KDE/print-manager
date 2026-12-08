@@ -1,0 +1,832 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_printer_manager\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-12 18:30+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: printermanager.cpp:100
+#, kde-format
+msgid "Add a new printer"
+msgstr "Yangi printer qöşiş"
+
+#: printermanager.cpp:102
+#, kde-format
+msgid "Add a new printer group"
+msgstr "Yangi printerlar guruhini qöşiş"
+
+#: printermanager.cpp:104 printermanager.cpp:106
+#, kde-format
+msgid "Configure a printer"
+msgstr "Printerni sozlaş"
+
+#: printermanager.cpp:325
+#, kde-format
+msgctxt "@list:item"
+msgid "IPP Everywhere™"
+msgstr "IPP Everywhere™"
+
+#: printermanager.cpp:352
+#, kde-format
+msgctxt "@list:item"
+msgid "Driverless"
+msgstr "Drayversiz"
+
+#: printermanager.cpp:355
+#, kde-format
+msgctxt "@list:item"
+msgid "PPD File"
+msgstr "PPD fayli"
+
+#: printermanager.cpp:397
+#, kde-format
+msgctxt "@info"
+msgid "Failed to get server settings: %1"
+msgstr "Server sozlamalarini olib bölmadi: %1"
+
+#: printermanager.cpp:434
+#, kde-format
+msgctxt "@info"
+msgid "Server Settings Not Saved: (%1): %2"
+msgstr "Server sozlamalari saqlanmadi: (%1): %2"
+
+#: printermanager.cpp:441
+#, kde-format
+msgctxt "@info"
+msgid "Fatal Save Server Settings: (%1): %2"
+msgstr "Server sozlamalarini saqlaşda jiddiy xato: (%1): %2"
+
+#: scpinstaller.cpp:71
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Install Error (package: %1)\n"
+"Check authentication credentials and make sure PackageKit is installed "
+"properly."
+msgstr ""
+"Örnatiş xatosi (paket: %1)\n"
+"Tasdiqlaş maʼlumotlarini tekşiring va PackageKit töğri örnatilganligiga "
+"işonç hosil qiling."
+
+#: ui/components/AddressExamples.qml:26
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Example Addresses"
+msgstr "Namunaviy manzillar"
+
+#: ui/components/BaseDevice.qml:86
+#, kde-format
+msgctxt "@label:title"
+msgid "Printing Device"
+msgstr "Çop etiş qurilmasi"
+
+#: ui/components/BaseDevice.qml:116
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Address:"
+msgstr "Manzil:"
+
+#: ui/components/BaseDevice.qml:126
+#, kde-format
+msgctxt "@info The printer/device address"
+msgid "Enter device address"
+msgstr "Qurilma manzilini kiriting"
+
+#: ui/components/Direct.qml:25
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Choose a device connection"
+msgstr "Qurilma ulanişini tanlang"
+
+#: ui/components/Drivers.qml:57
+#, kde-format
+msgctxt "@info:label"
+msgid "Recommended Drivers:"
+msgstr "Tavsiya etilgan drayverlar:"
+
+#: ui/components/Drivers.qml:108
+#, kde-format
+msgctxt "@action:button"
+msgid "Select Driver…"
+msgstr "Drayverni tanlaş…"
+
+#: ui/components/Drivers.qml:110
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select this driver for the printing device"
+msgstr "Çop etiş qurilmasi uçun uşbu drayverni tanlang"
+
+#: ui/components/Drivers.qml:120
+#, kde-format
+msgctxt "@action:button"
+msgid "Manual Driver Search…"
+msgstr "Drayverni qölda qidiriş…"
+
+#: ui/components/Drivers.qml:128
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Search for and select a driver based on printer make/model"
+msgstr ""
+"Printer işlab çiqaruvçisi/modeliga asoslanib drayverni qidiring va tanlang"
+
+#: ui/components/Lpd.qml:22
+#, kde-format
+msgctxt "@title:group"
+msgid "Line Printer Daemon (LPD) Protocol"
+msgstr "Line Printer Daemon (LPD) protokoli"
+
+#: ui/components/Lpd.qml:23
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Enter the address of the LPD device"
+msgstr "LPD qurilmasi manzilini kiriting"
+
+#: ui/components/Lpd.qml:63
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Queue:"
+msgstr "Navbat:"
+
+#: ui/components/Lpd.qml:68
+#, kde-format
+msgctxt "@info:placeholder The LPD device queue name"
+msgid "LPD queue name"
+msgstr "LPD navbati nomi"
+
+#: ui/components/Lpd.qml:75 ui/components/ManualUri.qml:82
+#: ui/components/Socket.qml:49
+#, kde-format
+msgctxt "@action:button"
+msgid "Continue with Address…"
+msgstr "Manzil bilan davom etiş…"
+
+#: ui/components/Lpd.qml:92
+#, kde-format
+msgctxt "@info:status"
+msgid "Invalid LPD URL: %1"
+msgstr "Yaroqsiz LPD URL: %1"
+
+#: ui/components/ManualUri.qml:23
+#, kde-format
+msgctxt "@title:group"
+msgid "Find remote printing devices"
+msgstr "Masofaviy çop etiş qurilmalarini topiş"
+
+#: ui/components/ManualUri.qml:24
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Enter the address of the remote host/device"
+msgstr "Masofaviy xost/qurilma manzilini kiriting"
+
+#: ui/components/ManualUri.qml:57
+#, kde-format
+msgctxt "@info:status"
+msgid "No Printers found at host: %1"
+msgstr "%1 xostida printerlar topilmadi"
+
+#: ui/components/ManualUri.qml:62
+#, kde-format
+msgctxt "@info:status"
+msgid "CUPS request error (%1): %2"
+msgstr "CUPS sörov xatosi (%1): %2"
+
+#: ui/components/ManualUri.qml:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Select Printer…"
+msgstr "Printerni tanlaş…"
+
+#: ui/components/ManualUri.qml:93
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"If the printer address is known, enter it and choose <interface>Continue</"
+"interface>.  If the printer is on a remote host, enter that address and "
+"choose <interface>Search</interface>."
+msgstr ""
+"Agar printer manzili maʼlum bölsa, uni kiriting va <interface>Davom etiş</"
+"interface>ni tanlang. Agar printer masofaviy xostda bölsa, öşa manzilni "
+"kiriting va <interface>Qidiriş</interface>ni tanlang."
+
+#: ui/components/Smb.qml:16
+#, kde-format
+msgctxt "@title:group"
+msgid "Set up a printer on a Windows Network"
+msgstr "Windows tarmoğida printerni sozlaş"
+
+#: ui/components/Smb.qml:17
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Enter the address of the Windows Printer"
+msgstr "Windows printeri manzilini kiriting"
+
+#: ui/components/Smb.qml:45
+#, kde-format
+msgctxt "@label:textbox Authentication user name"
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#: ui/components/Smb.qml:50
+#, kde-format
+msgctxt "@label:textbox Authentication password"
+msgid "Password:"
+msgstr "Parol:"
+
+#: ui/components/Smb.qml:54
+#, kde-format
+msgctxt "@action:button Accept current values and continue"
+msgid "Save Printer…"
+msgstr "Printerni saqlaş…"
+
+#: ui/components/Smb.qml:76
+#, kde-format
+msgctxt "@info:status"
+msgid "Invalid Printer URL: %1"
+msgstr "Yaroqsiz printer URL: %1"
+
+#: ui/components/Socket.qml:19
+#, kde-format
+msgctxt "@title:group"
+msgid "AppSocket Protocol (aka JetDirect)"
+msgstr "AppSocket protokoli (JetDirect)"
+
+#: ui/components/Socket.qml:20
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Enter the address of the AppSocket device"
+msgstr "AppSocket qurilmasi manzilini kiriting"
+
+#: ui/components/Socket.qml:65
+#, kde-format
+msgid "Invalid Socket URL: %1"
+msgstr "Yaroqsiz soket URL: %1"
+
+#: ui/FindPrinter.qml:128
+#, kde-format
+msgctxt "@title:window"
+msgid "Set up a Printer Connection"
+msgstr "Printer ulanişini sozlaş"
+
+#: ui/FindPrinter.qml:132 ui/main.qml:279
+#, kde-format
+msgctxt "@action:button"
+msgid "Refresh"
+msgstr "Yangilaş"
+
+#: ui/FindPrinter.qml:142
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Detected Devices"
+msgstr "Aniqlangan qurilmalarni körsatiş"
+
+#: ui/FindPrinter.qml:143
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Manual Options"
+msgstr "Qölda sozlaş variantlarini körsatiş"
+
+#: ui/FindPrinter.qml:219
+#, kde-format
+msgctxt "@info:status"
+msgid "This feature is not available (%1)"
+msgstr "Bu funksiya mavjud emas (%1)"
+
+#: ui/FindPrinter.qml:228
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to automatically discover any printing devices"
+msgstr "Çop etiş qurilmalarini avtomatik aniqlab bölmadi"
+
+#: ui/FindPrinter.qml:229
+#, kde-kuit-format
+msgctxt "@info:usagetip"
+msgid ""
+"Click <interface>Refresh</interface> to try again, or choose a manual "
+"configuration option from the list.<nl/><nl/>Note: Automatic printer "
+"discovery requires this system’s firewall to allow through the “mdns” "
+"service, or be disabled."
+msgstr ""
+"Qayta uriniş uçun <interface>Yangilaş</interface> tugmasini bosing yoki "
+"röyxatdan qölda sozlaş variantini tanlang.<nl/><nl/>Eslatma: Printerni "
+"avtomatik aniqlaş uşbu tizim xavfsizlik devoridan “mdns” xizmatiga ruxsat "
+"berilişini yoki öçirib qöyilişini talab qiladi."
+
+#: ui/FindPrinter.qml:238
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Choose a manual configuration option from the list"
+msgstr "Röyxatdan qölda sozlaş variantini tanlang"
+
+#: ui/Global.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "CUPS Server Settings"
+msgstr "CUPS server sozlamalari"
+
+#: ui/Global.qml:24
+#, kde-format
+msgctxt "@action:button"
+msgid "CUPS Print Server Admin"
+msgstr "CUPS çop etiş serveri maʼmuri"
+
+#: ui/Global.qml:31
+#, kde-format
+msgctxt "@action:button Reset to current settings"
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: ui/Global.qml:37
+#, kde-format
+msgctxt "@action:button Apply new settings"
+msgid "Apply"
+msgstr "Qöllaş"
+
+#: ui/Global.qml:89
+#, kde-format
+msgid "Please wait while the CUPS server restarts"
+msgstr "CUPS serveri qayta işga tuşgunça kuting"
+
+#: ui/Global.qml:127
+#, kde-format
+msgctxt "@option:check"
+msgid "Share printers connected to this system"
+msgstr "Uşbu tizimga ulangan printerlarni baham köriş"
+
+#: ui/Global.qml:139
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow printing from the Internet"
+msgstr "Internetdan çop etişga ruxsat beriş"
+
+#: ui/Global.qml:145
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow remote administration"
+msgstr "Masofaviy boşqaruvga ruxsat beriş"
+
+#: ui/Global.qml:150
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow users to cancel any job (not just their own)"
+msgstr ""
+"Foydalanuvçilarga har qanday vazifani (faqat özlarinikini emas) bekor "
+"qilişga ruxsat beriş"
+
+#: ui/InstallDialog.qml:15
+#, kde-format
+msgctxt "@title:window"
+msgid "Printer Setup Helpers"
+msgstr "Printerni sozlaş yordamçilari"
+
+#: ui/InstallDialog.qml:71
+#, kde-format
+msgctxt "@info:status"
+msgid "Install has completed successfully"
+msgstr "Örnatiş muvaffaqiyatli yakunlandi"
+
+#: ui/InstallDialog.qml:73
+#, kde-format
+msgctxt "@info:status"
+msgid "Installation failed"
+msgstr "Örnatiş muvaffaqiyatsiz böldi"
+
+#: ui/InstallDialog.qml:75
+#, kde-format
+msgctxt "@info:status"
+msgid "Installing…"
+msgstr "Örnatilmoqda…"
+
+#: ui/InstallDialog.qml:91
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Report this issue to %1"
+msgstr "Uşbu muammo haqida %1 ga xabar beriş"
+
+#: ui/main.qml:38
+#, kde-format
+msgid "new_queue"
+msgstr "yangi_navbat"
+
+#: ui/main.qml:38
+#, kde-format
+msgid "new_group"
+msgstr "yangi_guruh"
+
+#: ui/main.qml:87
+#, kde-kuit-format
+msgctxt "@info:usagetip"
+msgid ""
+"A printer support package that provides convenience features does not appear "
+"to be installed.<nl/><nl/>Because this distro does not include PackageKit, "
+"we cannot provide an install option. Please use your package manager to "
+"install the <command>system-config-printer</command> package manually."
+msgstr ""
+"Qulaylik xususiyatlarini taqdim etuvçi printer qöllab-quvvatlaş paketi "
+"örnatilmagan körinadi.<nl/><nl/>Uşbu distributivda PackageKit mavjud "
+"emasligi sababli, örnatiş imkoniyatini taqdim eta olmaymiz. <command>system-"
+"config-printer</command> paketini qölda örnatiş uçun paket menejeringizdan "
+"foydalaning."
+
+#: ui/main.qml:89
+#, kde-format
+msgctxt "@info:usagetip"
+msgid ""
+"A printer support package that provides convenience features does not appear "
+"to be installed."
+msgstr ""
+"Qulaylik xususiyatlarini taqdim etuvçi printer qöllab-quvvatlaş paketi "
+"örnatilmagan körinadi."
+
+#: ui/main.qml:95
+#, kde-format
+msgctxt "@action:button Install printer setup helper package"
+msgid "Install It"
+msgstr "Uni örnatiş"
+
+#: ui/main.qml:126
+#, kde-format
+msgctxt "@action:button The thing being added is a printer"
+msgid "Add…"
+msgstr "Qöşiş…"
+
+#: ui/main.qml:127
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Printer…"
+msgstr "Printer qöşiş…"
+
+#: ui/main.qml:133
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Group…"
+msgstr "Guruh qöşiş…"
+
+#: ui/main.qml:139
+#, kde-format
+msgctxt "@action:button"
+msgid "Configure Print Server…"
+msgstr "Çop etiş serverini sozlaş…"
+
+#: ui/main.qml:266
+#, kde-format
+msgctxt "@info:status"
+msgid "No printers are currently set up"
+msgstr "Hozirda heç qanday printer sozlanmagan"
+
+#: ui/main.qml:267
+#, kde-kuit-format
+msgctxt "@info:usagetip"
+msgid ""
+"Click <interface>Add…</interface> to set up a new printer on this computer"
+msgstr ""
+"Kompyuterda yangi printerni sozlaş uçun <interface>Qöşiş…</interface> "
+"tugmasini bosing"
+
+#: ui/main.qml:276
+#, kde-format
+msgctxt "@info:status"
+msgid "Printing services not available"
+msgstr "Çop etiş xizmatlari mavjud emas"
+
+#: ui/main.qml:277
+#, kde-kuit-format
+msgctxt "@info:usagetip"
+msgid ""
+"Click <interface>Configure Print Server…</interface> to check settings, or "
+"verify that the CUPS system service is active."
+msgstr ""
+"Sozlamalarni tekşiriş uçun <interface>Çop etiş serverini sozlaş…</interface> "
+"tugmasini bosing yoki CUPS tizim xizmati faol ekanligini tekşiring."
+
+#: ui/main.qml:317
+#, kde-format
+msgid "Printers"
+msgstr "Printerlar"
+
+#: ui/main.qml:317
+#, kde-format
+msgid "Printer Groups"
+msgstr "Printer guruhlari"
+
+#: ui/main.qml:374
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Print Queue"
+msgstr "Çop etiş navbatini oçiş"
+
+#: ui/main.qml:380
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Resume printing"
+msgstr "Çop etişni davom ettiriş"
+
+#: ui/main.qml:381
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Pause printing"
+msgstr "Çop etişni töxtatib turiş"
+
+#: ui/main.qml:387
+#, kde-format
+msgctxt "@action:button Resume printing"
+msgid "Resume"
+msgstr "Davom ettiriş"
+
+#: ui/main.qml:388
+#, kde-format
+msgctxt "@action:button Pause printing"
+msgid "Pause"
+msgstr "Pauza"
+
+#: ui/MakeModel.qml:91
+#, kde-format
+msgctxt "@title:window"
+msgid "Select a printer make/model"
+msgstr "Printer işlab çiqaruvçisi/modelini tanlang"
+
+#: ui/MakeModel.qml:93
+#, kde-format
+msgctxt "@title:window"
+msgid "Printer Driver (%1)"
+msgstr "Printer drayveri (%1)"
+
+#: ui/MakeModel.qml:100
+#, kde-format
+msgctxt "@title:window"
+msgid "Printer Driver"
+msgstr "Printer drayveri"
+
+#: ui/MakeModel.qml:146
+#, kde-format
+msgctxt "@action:button Select ipp everywhere driver"
+msgid "Use IPP Everywhere™"
+msgstr "IPP Everywhere™ dan foydalaniş"
+
+#: ui/MakeModel.qml:161
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: ui/MakeModel.qml:166
+#, kde-format
+msgid "Select a PostScript Printer Description (PPD) file"
+msgstr "PostScript printer tavsifi (PPD) faylini tanlang"
+
+#: ui/MakeModel.qml:173
+#, kde-format
+msgid "Printer model is required.  Please select a printer model."
+msgstr "Printer modeli talab qilinadi. Iltimos, printer modelini tanlang."
+
+#: ui/MakeModel.qml:230
+#, kde-format
+msgctxt "@option:radio"
+msgid "Select Make and Model:"
+msgstr "Işlab çiqaruvçi va modelni tanlang:"
+
+#: ui/MakeModel.qml:242
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Filter Models"
+msgstr "Modellarni filtrlaş"
+
+#: ui/MakeModel.qml:336
+#, kde-format
+msgctxt "@option:radio"
+msgid "PPD file:"
+msgstr "PPD fayli:"
+
+#: ui/MakeModel.qml:355
+#, kde-format
+msgctxt "@action:button"
+msgid "Select PPD File…"
+msgstr "PPD faylini tanlaş…"
+
+#: ui/MakeModel.qml:363
+#, kde-format
+msgid "Select"
+msgstr "Tanlang"
+
+#: ui/MakeModel.qml:364
+#, kde-format
+msgid "PostScript Printer Description Files (*.ppd)"
+msgstr "PostScript printer tavsifi fayllari (*.ppd)"
+
+#: ui/PrinterSettings.qml:46
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Group"
+msgstr "Guruh qöşiş"
+
+#: ui/PrinterSettings.qml:47
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Printer"
+msgstr "Printer qöşiş"
+
+#: ui/PrinterSettings.qml:58
+#, kde-format
+msgid "Configure…"
+msgstr "Sozlaş…"
+
+#: ui/PrinterSettings.qml:63
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: ui/PrinterSettings.qml:80
+#, kde-format
+msgctxt "@action:button"
+msgid "CUPS Printers Overview Help"
+msgstr "CUPS printerlari umumiy yordami"
+
+#: ui/PrinterSettings.qml:86
+#, kde-format
+msgctxt "@action:button"
+msgid "Printer/Device Admin Page"
+msgstr "Printer/qurilma maʼmuri sahifasi"
+
+#: ui/PrinterSettings.qml:104
+#, kde-format
+msgctxt "@action:button Add printer"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: ui/PrinterSettings.qml:105
+#, kde-format
+msgctxt "@action:button Apply changes"
+msgid "Apply"
+msgstr "Qöllaş"
+
+#: ui/PrinterSettings.qml:113
+#, kde-format
+msgctxt "@info:status"
+msgid "Queue name is required. Enter a unique queue name."
+msgstr "Navbat nomi talab qilinadi. Noyob navbat nomini kiriting."
+
+#: ui/PrinterSettings.qml:118
+#, kde-format
+msgctxt "@info:status"
+msgid "Queue name must be unique. Enter a unique queue name."
+msgstr "Navbat nomi noyob bölişi kerak. Noyob navbat nomini kiriting."
+
+#: ui/PrinterSettings.qml:126
+#, kde-format
+msgctxt "@info:status"
+msgid "Make/Model is required. Choose \"Select\" to pick Make/Model"
+msgstr ""
+"Işlab çiqaruvçi/Model kiritilişi şart. Işlab çiqaruvçi/Modelni tanlaş uçun "
+"\"Tanlang\" tugmasini bosing"
+
+#: ui/PrinterSettings.qml:137
+#, kde-format
+msgctxt "@info:status Printer class/group"
+msgid "Configuring group, please wait…"
+msgstr "Guruh sozlanmoqda, iltimos kuting…"
+
+#: ui/PrinterSettings.qml:139
+#, kde-format
+msgctxt "@info:status"
+msgid "Configuring printer, please wait…"
+msgstr "Printer sozlanmoqda, iltimos kuting…"
+
+#: ui/PrinterSettings.qml:182
+#, kde-format
+msgid "Failed to remove the printer: %1"
+msgstr "Printerni olib taşlab bölmadi: %1"
+
+#: ui/PrinterSettings.qml:215
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Group?"
+msgstr "Guruh olib taşlansinmi?"
+
+#: ui/PrinterSettings.qml:216
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Printer?"
+msgstr "Printer olib taşlansinmi?"
+
+#: ui/PrinterSettings.qml:218
+#, kde-format
+msgctxt "@info %1 is the name of a printer or printer group"
+msgid "'%1' will be removed."
+msgstr "'%1' olib taşlanadi."
+
+#: ui/PrinterSettings.qml:225
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Group"
+msgstr "Guruhni olib taşlaş"
+
+#: ui/PrinterSettings.qml:226
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Printer"
+msgstr "Printerni olib taşlaş"
+
+#: ui/PrinterSettings.qml:235
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: ui/PrinterSettings.qml:357
+#, kde-format
+msgctxt "@action:check Set default printer"
+msgid "Default printer"
+msgstr "Standart printer"
+
+#: ui/PrinterSettings.qml:372
+#, kde-format
+msgctxt "@info"
+msgid "To change the default printer, set another printer as the default."
+msgstr ""
+"Standart printerni özgartiriş uçun boşqa printerni standart qilib belgilang."
+
+#: ui/PrinterSettings.qml:381
+#, kde-format
+msgctxt "@action:check"
+msgid "Share this group"
+msgstr "Uşbu guruhni baham köriş"
+
+#: ui/PrinterSettings.qml:382
+#, kde-format
+msgctxt "@action:check"
+msgid "Share this printer"
+msgstr "Uşbu printerni baham köriş"
+
+#: ui/PrinterSettings.qml:389
+#, kde-format
+msgctxt "@action:check"
+msgid "Accepting print jobs"
+msgstr "Çop etiş vazifalarini qabul qiliş"
+
+#: ui/PrinterSettings.qml:437
+#, kde-format
+msgctxt "@action:button"
+msgid "Print Test Page"
+msgstr "Sinov sahifasini çop etiş"
+
+#: ui/PrinterSettings.qml:443
+#, kde-format
+msgctxt "@action:button"
+msgid "Print Self-Test Page"
+msgstr "Öz-özini sinaş sahifasini çop etiş"
+
+#: ui/PrinterSettings.qml:450
+#, kde-format
+msgctxt "@action:button"
+msgid "Clean Print Heads"
+msgstr "Çop etiş kallaklarini tozalaş"
+
+#: ui/PrinterSettings.qml:468
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Queue Name:"
+msgstr "Navbat nomi:"
+
+#: ui/PrinterSettings.qml:493
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#: ui/PrinterSettings.qml:505
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Location:"
+msgstr "Manzil:"
+
+#: ui/PrinterSettings.qml:517
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Connection:"
+msgstr "Ulaniş:"
+
+#: ui/PrinterSettings.qml:531
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Member Printers:"
+msgstr "Aʼzo printerlar:"
+
+#: ui/PrinterSettings.qml:667
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Make/Model:"
+msgstr "Işlab çiqaruvçi/Model:"
+
+#: ui/PrinterSettings.qml:682
+#, kde-format
+msgctxt "@action:button Select printer make/model"
+msgid "Select…"
+msgstr "Tanlaş…"

@@ -1,0 +1,859 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: print-manager\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-16 00:50+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: src/configure-printer/ConfigureDialog.cpp:96
+#: src/configure-printer/ConfigureDialog.cpp:97
+#, kde-format
+msgid "Media Settings"
+msgstr "Media sozlamalari"
+
+#: src/configure-printer/ConfigureDialog.cpp:104
+#: src/configure-printer/ConfigureDialog.cpp:105
+#, kde-format
+msgid "Banners, Policies and Allowed Users"
+msgstr "Bannerlar, siyosatlar va ruxsat berilgan foydalanuvçilar"
+
+#: src/configure-printer/ConfigureDialog.cpp:182
+#, kde-format
+msgid ""
+"The current page has changes.\n"
+"Do you want to save them?"
+msgstr ""
+"Joriy sahifada özgarişlar mavjud.\n"
+"Ularni saqlaşni xohlaysizmi?"
+
+#: src/configure-printer/ConfigureDialog.cpp:184
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: src/configure-printer/main.cpp:25
+#, kde-format
+msgid "Configure Printer"
+msgstr "Printerni sozlaş"
+
+#: src/configure-printer/main.cpp:27
+#, kde-format
+msgid "ConfigurePrinter"
+msgstr "Printerni sozlaş"
+
+#: src/configure-printer/main.cpp:29
+#, kde-format
+msgid "(C) 2010-2018 Daniel Nicoletti"
+msgstr "© 2010-2018 Daniel Nicoletti"
+
+#: src/configure-printer/main.cpp:31
+#, kde-format
+msgid "Port to Qt 5 / Plasma 5"
+msgstr "Qt 5 / Plasma 5 versiyasiga köçiriş"
+
+#: src/configure-printer/main.cpp:32
+#, kde-format
+msgid "Port to Qt 6 / Plasma 6"
+msgstr "Qt 6 / Plasma 6 versiyasiga köçiriş"
+
+#: src/configure-printer/main.cpp:39
+#, kde-format
+msgid "Printer to be configured"
+msgstr "Sozlanadigan printer"
+
+#: src/configure-printer/PrinterBehavior.cpp:192
+#, kde-format
+msgid "Abort job"
+msgstr "Vazifani bekor qiliş"
+
+#: src/configure-printer/PrinterBehavior.cpp:194
+#, kde-format
+msgid "Retry current job"
+msgstr "Joriy vazifani qayta urinib köriş"
+
+#: src/configure-printer/PrinterBehavior.cpp:196
+#, kde-format
+msgid "Retry job"
+msgstr "Vazifani qayta urinib köriş"
+
+#: src/configure-printer/PrinterBehavior.cpp:198
+#, kde-format
+msgid "Stop printer"
+msgstr "Printerni töxtatiş"
+
+#: src/configure-printer/PrinterBehavior.cpp:207
+#, kde-format
+msgid "Authenticated"
+msgstr "Tasdiqlangan"
+
+#: src/configure-printer/PrinterBehavior.cpp:209
+#, kde-format
+msgid "Default"
+msgstr "Standart"
+
+#: src/configure-printer/PrinterBehavior.cpp:218
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#: src/configure-printer/PrinterBehavior.cpp:220
+#, kde-format
+msgid "Classified"
+msgstr "Maxfiy"
+
+#: src/configure-printer/PrinterBehavior.cpp:222
+#, kde-format
+msgid "Confidential"
+msgstr "Maxfiy (işonçli)"
+
+#: src/configure-printer/PrinterBehavior.cpp:224
+#, kde-format
+msgid "Secret"
+msgstr "Sir"
+
+#: src/configure-printer/PrinterBehavior.cpp:226
+#, kde-format
+msgid "Standard"
+msgstr "Oddiy"
+
+#: src/configure-printer/PrinterBehavior.cpp:228
+#, kde-format
+msgid "Topsecret"
+msgstr "Öta maxfiy"
+
+#: src/configure-printer/PrinterBehavior.cpp:230
+#, kde-format
+msgid "Unclassified"
+msgstr "Tasniflanmagan"
+
+#. i18n: ectx: property (title), widget (QGroupBox, BanneryGB)
+#: src/configure-printer/PrinterBehavior.ui:20
+#, kde-format
+msgid "Banners"
+msgstr "Bannerlar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: src/configure-printer/PrinterBehavior.ui:26
+#, kde-format
+msgid "Starting Banner:"
+msgstr "Boşlanğiç banner:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: src/configure-printer/PrinterBehavior.ui:46
+#, kde-format
+msgid "Ending Banner:"
+msgstr "Yakuniy banner:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, PoliciesGB)
+#: src/configure-printer/PrinterBehavior.ui:81
+#, kde-format
+msgid "Policies"
+msgstr "Siyosatlar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: src/configure-printer/PrinterBehavior.ui:87
+#, kde-format
+msgid "Operation Policy:"
+msgstr "Amal siyosati:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: src/configure-printer/PrinterBehavior.ui:100
+#, kde-format
+msgid "Error Policy:"
+msgstr "Xatolik siyosati:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, AllowGB)
+#: src/configure-printer/PrinterBehavior.ui:133
+#, kde-format
+msgid "Allowed Users"
+msgstr "Ruxsat berilgan foydalanuvçilar"
+
+#. i18n: ectx: property (text), widget (QRadioButton, preventRB)
+#: src/configure-printer/PrinterBehavior.ui:139
+#, kde-format
+msgid "Pre&vent these users from printing "
+msgstr "Bu foydalanuvçilarga çop etişni ta&qiqlaş "
+
+#. i18n: ectx: property (text), widget (QRadioButton, allowRB)
+#: src/configure-printer/PrinterBehavior.ui:146
+#, kde-format
+msgid "A&llow these users to print"
+msgstr "Bu foydalanuvçilarga çop etişga ru&xsat beriş"
+
+#: src/configure-printer/PrinterOptions.cpp:52
+#, kde-format
+msgid "Set Default Options"
+msgstr "Standart parametrlarni örnatiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, autoConfigurePB)
+#: src/configure-printer/PrinterOptions.ui:26
+#, kde-format
+msgid "Query Printer for Default Options"
+msgstr "Standart parametrlar uçun printerdan sörov oliş"
+
+#: src/kcm/printermanager.cpp:100
+#, kde-format
+msgid "Add a new printer"
+msgstr "Yangi printer qöşiş"
+
+#: src/kcm/printermanager.cpp:102
+#, kde-format
+msgid "Add a new printer group"
+msgstr "Yangi printerlar guruhini qöşiş"
+
+#: src/kcm/printermanager.cpp:104 src/kcm/printermanager.cpp:106
+#, kde-format
+msgid "Configure a printer"
+msgstr "Printerni sozlaş"
+
+#: src/kcm/printermanager.cpp:325
+#, kde-format
+msgctxt "@list:item"
+msgid "IPP Everywhere™"
+msgstr "IPP Everywhere™"
+
+#: src/kcm/printermanager.cpp:352
+#, kde-format
+msgctxt "@list:item"
+msgid "Driverless"
+msgstr "Drayversiz"
+
+#: src/kcm/printermanager.cpp:355
+#, kde-format
+msgctxt "@list:item"
+msgid "PPD File"
+msgstr "PPD fayli"
+
+#: src/kcm/printermanager.cpp:397
+#, kde-format
+msgctxt "@info"
+msgid "Failed to get server settings: %1"
+msgstr "Server sozlamalarini olib bölmadi: %1"
+
+#: src/kcm/printermanager.cpp:434
+#, kde-format
+msgctxt "@info"
+msgid "Server Settings Not Saved: (%1): %2"
+msgstr "Server sozlamalari saqlanmadi: (%1): %2"
+
+#: src/kcm/printermanager.cpp:441
+#, kde-format
+msgctxt "@info"
+msgid "Fatal Save Server Settings: (%1): %2"
+msgstr "Server sozlamalarini saqlaşda jiddiy xato: (%1): %2"
+
+#: src/kcm/scpinstaller.cpp:71
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Install Error (package: %1)\n"
+"Check authentication credentials and make sure PackageKit is installed "
+"properly."
+msgstr ""
+"Örnatiş xatosi (paket: %1)\n"
+"Autentifikatsiya maʼlumotlarini tekşiring va PackageKit töğri "
+"örnatilganligiga işonç hosil qiling."
+
+#: src/kded/CupsWatcher.cpp:55
+#, kde-format
+msgctxt "@info:status %1 is the reason message for the status"
+msgid ""
+"%1\n"
+"The print job will complete when the printer becomes available."
+msgstr ""
+"%1\n"
+"Printer mavjud bölganda çop etiş vazifasi yakunlanadi."
+
+#: src/kded/CupsWatcher.cpp:59
+#, kde-format
+msgctxt "@action:button Prompt to resume printer"
+msgid "Resume Printer"
+msgstr "Printerni davom ettiriş"
+
+#: src/kded/CupsWatcher.cpp:89
+#, kde-format
+msgctxt "@action:button check printer ink levels"
+msgid "Check Levels…"
+msgstr "Darajalarni tekşiriş…"
+
+#: src/kded/NewPrinterNotification.cpp:100
+#, kde-format
+msgid "The New Printer was added"
+msgstr "Yangi printer qöşildi"
+
+#: src/kded/NewPrinterNotification.cpp:102
+#, kde-format
+msgid "The New Printer might have a driver problem"
+msgstr "Yangi printerda drayver muammosi bölişi mumkin"
+
+#: src/kded/NewPrinterNotification.cpp:150
+#, kde-format
+msgid "Printer queue was not created"
+msgstr "Printer navbati yaratilmadi"
+
+#: src/kded/NewPrinterNotification.cpp:152
+#, kde-format
+msgid "Printer driver not found for %1 %2"
+msgstr "%1 %2 uçun printer drayveri topilmadi"
+
+#: src/kded/NewPrinterNotification.cpp:154
+#, kde-format
+msgid "Printer driver not found for %1"
+msgstr "%1 uçun printer drayveri topilmadi"
+
+#: src/kded/NewPrinterNotification.cpp:156
+#, kde-format
+msgid "Printer driver not found for this printer"
+msgstr "Uşbu printer uçun printer drayveri topilmadi"
+
+#: src/kded/NewPrinterNotification.cpp:158
+#, kde-format
+msgid "Add Printer…"
+msgstr "Printer qöşiş…"
+
+#: src/kded/NewPrinterNotification.cpp:215
+#, kde-format
+msgid "'%1' has been added, please check its driver"
+msgstr "'%1' qöşildi, iltimos, uning drayverini tekşiring"
+
+#: src/kded/NewPrinterNotification.cpp:216
+#: src/kded/NewPrinterNotification.cpp:247
+#, kde-format
+msgid "Configure"
+msgstr "Sozlaş"
+
+#: src/kded/NewPrinterNotification.cpp:221
+#, kde-format
+msgid "'%1' has been added, using the '%2' driver"
+msgstr "'%1' qöşildi, '%2' drayveridan foydalanilmoqda"
+
+#: src/kded/NewPrinterNotification.cpp:223
+#: src/kded/NewPrinterNotification.cpp:242
+#, kde-format
+msgid "Print test page"
+msgstr "Sinov sahifasini çop etiş"
+
+#: src/kded/NewPrinterNotification.cpp:228
+#, kde-format
+msgid "Check driver"
+msgstr "Drayverni tekşiriş"
+
+#: src/kded/NewPrinterNotification.cpp:240
+#, kde-format
+msgid "'%1' is ready for printing."
+msgstr "'%1' çop etişga tayyor."
+
+#: src/libkcups/CommandHelpers.cpp:94
+#, kde-format
+msgctxt "@info"
+msgid "Failed to configure class: "
+msgstr "Sinfni sozlaş muvaffaqiyatsiz tugadi: "
+
+#: src/libkcups/CommandHelpers.cpp:94
+#, kde-format
+msgctxt "@info"
+msgid "Failed to configure printer: "
+msgstr "Printerni sozlaş muvaffaqiyatsiz tugadi: "
+
+#: src/libkcups/CommandHelpers.cpp:138
+#, kde-format
+msgid "Print Self-Test Page"
+msgstr "Öz-özini sinaş sahifasini çop etiş"
+
+#: src/libkcups/CommandHelpers.cpp:144
+#, kde-format
+msgid "Clean Print Heads"
+msgstr "Çop etiş kallaklarini tozalaş"
+
+#: src/libkcups/DevicesModel.cpp:51
+#, kde-format
+msgctxt "@item"
+msgid "Manual Config"
+msgstr "Qölda sozlaş"
+
+#: src/libkcups/DevicesModel.cpp:63
+#, kde-format
+msgid "Parallel Port"
+msgstr "Parallel port"
+
+#: src/libkcups/DevicesModel.cpp:65
+#, kde-format
+msgid "Serial Port"
+msgstr "Ketma-ket port"
+
+#: src/libkcups/DevicesModel.cpp:67
+#, kde-format
+msgid "USB"
+msgstr "USB"
+
+#: src/libkcups/DevicesModel.cpp:69
+#, kde-format
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: src/libkcups/DevicesModel.cpp:71
+#, kde-format
+msgid "Fax - HP Linux Imaging and Printing (HPLIP)"
+msgstr "Faks - HP Linux Imaging and Printing (HPLIP)"
+
+#: src/libkcups/DevicesModel.cpp:73
+#, kde-format
+msgid "HP Linux Imaging and Printing (HPLIP)"
+msgstr "HP Linux Imaging and Printing (HPLIP)"
+
+#: src/libkcups/DevicesModel.cpp:75
+#, kde-format
+msgid "Hardware Abstraction Layer (HAL)"
+msgstr "Uskunaviy abstraksiya qatlami (HAL)"
+
+#: src/libkcups/DevicesModel.cpp:77
+#, kde-format
+msgid "AppSocket/HP JetDirect"
+msgstr "AppSocket/HP JetDirect"
+
+#: src/libkcups/DevicesModel.cpp:82
+#, kde-format
+msgid "LPD/LPR queue"
+msgstr "LPD/LPR navbati"
+
+#: src/libkcups/DevicesModel.cpp:84
+#, kde-format
+msgid "LPD/LPR queue %1"
+msgstr "LPD/LPR navbati %1"
+
+#: src/libkcups/DevicesModel.cpp:87
+#, kde-format
+msgid "Windows Printer via SAMBA"
+msgstr "SAMBA orqali Windows printeri"
+
+#: src/libkcups/DevicesModel.cpp:92
+#, kde-format
+msgid "IPP"
+msgstr "IPP"
+
+#: src/libkcups/DevicesModel.cpp:94
+#, kde-format
+msgid "IPP %1"
+msgstr "IPP %1"
+
+#: src/libkcups/DevicesModel.cpp:97
+#, kde-format
+msgid "HTTP"
+msgstr "HTTP"
+
+#: src/libkcups/DevicesModel.cpp:102
+#, kde-format
+msgid "Remote CUPS printer via DNS-SD"
+msgstr "DNS-SD orqali masofaviy CUPS printeri"
+
+#: src/libkcups/DevicesModel.cpp:105
+#, kde-format
+msgid "IPP network printer via DNS-SD"
+msgstr "DNS-SD orqali IPP tarmoq printeri"
+
+#: src/libkcups/DevicesModel.cpp:107
+#, kde-format
+msgid "LPD network printer via DNS-SD"
+msgstr "DNS-SD orqali LPD tarmoq printeri"
+
+#: src/libkcups/DevicesModel.cpp:109
+#, kde-format
+msgid "AppSocket/JetDirect network printer via DNS-SD"
+msgstr "DNS-SD orqali AppSocket/JetDirect tarmoq printeri"
+
+#: src/libkcups/DevicesModel.cpp:111
+#, kde-format
+msgid "Network printer via DNS-SD"
+msgstr "DNS-SD orqali tarmoq printeri"
+
+#: src/libkcups/DevicesModel.cpp:123
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "A printer connected to the parallel port"
+msgstr "Parallel portga ulangan printer"
+
+#: src/libkcups/DevicesModel.cpp:124
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "A printer connected via Bluetooth"
+msgstr "Bluetooth orqali ulangan printer"
+
+#: src/libkcups/DevicesModel.cpp:125
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Local printer detected by the Hardware Abstraction Layer (HAL)"
+msgstr ""
+"Uskunaviy abstraksiya qatlami (HAL) tomonidan aniqlangan mahalliy printer"
+
+#: src/libkcups/DevicesModel.cpp:126
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"HPLIP software driving a fax machine, or the fax function of a multi-"
+"function device"
+msgstr ""
+"Faks qurilmasini yoki köp funksiyali qurilmaning faks funksiyasini "
+"boşqaruvçi HPLIP dasturi"
+
+#: src/libkcups/DevicesModel.cpp:127
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"HPLIP software driving a printer, or the printer function of a multi-"
+"function device"
+msgstr ""
+"Printerni yoki köp funksiyali qurilmaning printer funksiyasini boşqaruvçi "
+"HPLIP dasturi"
+
+#: src/libkcups/DevicesModel.cpp:128
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "IPP Network printer via IPP"
+msgstr "IPP orqali IPP tarmoq printeri"
+
+#: src/libkcups/DevicesModel.cpp:129
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "A printer connected to a USB port"
+msgstr "USB portiga ulangan printer"
+
+#: src/libkcups/DevicesModel.cpp:135
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remote CUPS printer via DNS-SD"
+msgstr "DNS-SD orqali masofaviy CUPS printeri"
+
+#: src/libkcups/DevicesModel.cpp:147
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Network printer via DNS-SD"
+msgstr "DNS-SD orqali tarmoq printeri"
+
+#: src/libkcups/DevicesModel.cpp:149
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "%1 network printer via DNS-SD"
+msgstr "DNS-SD orqali %1 tarmoq printeri"
+
+#: src/libkcups/DevicesModel.cpp:224
+#, kde-format
+msgid "Failed to get a list of devices: '%1'"
+msgstr "Qurilmalar röyxatini oliş muvaffaqiyatsiz böldi: '%1'"
+
+#: src/libkcups/DevicesModel.cpp:260
+#, kde-format
+msgid "Failed to group devices: '%1'"
+msgstr "Qurilmalarni guruhlaş muvaffaqiyatsiz böldi: '%1'"
+
+#: src/libkcups/DevicesModel.cpp:389
+#, kde-format
+msgctxt "@item"
+msgid "Discovered Network Printers"
+msgstr "Topilgan tarmoq printerlari"
+
+#: src/libkcups/DevicesModel.cpp:395
+#, kde-format
+msgctxt "@item"
+msgid "Other Network Printers"
+msgstr "Boşqa tarmoq printerlari"
+
+#: src/libkcups/DevicesModel.cpp:401
+#, kde-format
+msgctxt "@item"
+msgid "Local Printers"
+msgstr "Mahalliy printerlar"
+
+#: src/libkcups/JobModel.cpp:26
+#, kde-format
+msgid "Status"
+msgstr "Holati"
+
+#: src/libkcups/JobModel.cpp:27
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: src/libkcups/JobModel.cpp:28
+#, kde-format
+msgid "User"
+msgstr "Foydalanuvçi"
+
+#: src/libkcups/JobModel.cpp:29
+#, kde-format
+msgid "Created"
+msgstr "Yaratilgan"
+
+#: src/libkcups/JobModel.cpp:30 src/libkcups/JobModel.cpp:451
+#, kde-format
+msgid "Completed"
+msgstr "Bajarilgan"
+
+#: src/libkcups/JobModel.cpp:31
+#, kde-format
+msgid "Pages"
+msgstr "Sahifalar"
+
+#: src/libkcups/JobModel.cpp:32
+#, kde-format
+msgid "Processed"
+msgstr "Qayta işlangan"
+
+#: src/libkcups/JobModel.cpp:33
+#, kde-format
+msgid "Size"
+msgstr "Ölçami"
+
+#: src/libkcups/JobModel.cpp:34
+#, kde-format
+msgid "Status Message"
+msgstr "Holat xabari"
+
+#: src/libkcups/JobModel.cpp:35
+#, kde-format
+msgid "Printer"
+msgstr "Printer"
+
+#: src/libkcups/JobModel.cpp:36
+#, kde-format
+msgid "From Hostname"
+msgstr "Xost nomidan"
+
+#: src/libkcups/JobModel.cpp:167
+#, kde-format
+msgctxt "@info:progress The job name (%1) and the printer name (%2)"
+msgid "Processing\t%1 [%2]"
+msgstr "Bajarilmoqda\t%1 [%2]"
+
+#: src/libkcups/JobModel.cpp:233
+#, kde-format
+msgctxt ""
+"@info:status The processing detail message (%1), the job name (%2) and the "
+"printer name (%3)"
+msgid "%1\t%2 [%3]"
+msgstr "%1\t%2 [%3]"
+
+#: src/libkcups/JobModel.cpp:445
+#, kde-format
+msgid "Pending"
+msgstr "Kutilmoqda"
+
+#: src/libkcups/JobModel.cpp:446
+#, kde-format
+msgid "On hold"
+msgstr "Uşlab turilibdi"
+
+#: src/libkcups/JobModel.cpp:448
+#, kde-format
+msgid "Stopped"
+msgstr "Töxtatilgan"
+
+#: src/libkcups/JobModel.cpp:449
+#, kde-format
+msgid "Canceled"
+msgstr "Bekor qilindi"
+
+#: src/libkcups/JobModel.cpp:450
+#, kde-format
+msgid "Aborted"
+msgstr "Töxtatib qöyilgan"
+
+#: src/libkcups/KCupsConnection.cpp:728
+#, kde-format
+msgid "A CUPS connection requires authentication: \"%1\""
+msgstr "CUPS ulanişi tasdiqlanişni talab qiladi: \"%1\""
+
+#: src/libkcups/KCupsPasswordDialog.cpp:21
+#, kde-format
+msgid "Enter an username and a password to complete the task"
+msgstr "Vazifani yakunlaş uçun foydalanuvçi nomi va parolni kiriting"
+
+#: src/libkcups/KCupsPasswordDialog.cpp:43
+#, kde-format
+msgid "Wrong username or password"
+msgstr "Foydalanuvçi nomi yoki parol notöğri"
+
+#: src/libkcups/KCupsPrinter.cpp:147
+#, kde-format
+msgctxt "@info:usagetip The name and type of the ink cartridge"
+msgid "%1 (%2) appears to be empty."
+msgstr "%1 (%2) böş körinadi."
+
+#: src/libkcups/KCupsPrinter.cpp:150
+#, kde-format
+msgctxt ""
+"@info:usagetip The name and type of the ink cartridge and percent ink "
+"remaining"
+msgid "%1 (%2) appears to be low (%3% remaining)."
+msgstr "%1 (%2) kam qolgan körinadi (%3% qoldi)."
+
+#: src/libkcups/KCupsPrinter.cpp:157
+#, kde-format
+msgctxt ""
+"@info:usagetip The name, type, and percentage full of the waste receptacle"
+msgid "%1 (%2) is almost full (%3%)"
+msgstr "%1 (%2) deyarli tölgan (%3%)"
+
+#: src/libkcups/KCupsPrinter.cpp:309
+#, kde-format
+msgctxt "@info:status"
+msgid "The printer is paused or stopped."
+msgstr "Printer töxtatib turilibdi yoki töxtagan."
+
+#: src/libkcups/KCupsRequest.cpp:31
+#, kde-format
+msgid "Print service is unavailable"
+msgstr "Çop etiş xizmati mavjud emas"
+
+#: src/libkcups/KCupsRequest.cpp:33
+#, kde-format
+msgid "Not found"
+msgstr "Topilmadi"
+
+#: src/libkcups/KCupsRequest.cpp:390
+#, kde-format
+msgid "Test Page"
+msgstr "Sinov sahifasi"
+
+#: src/libkcups/KCupsRequest.cpp:418
+#, kde-format
+msgid "Unable to send command to printer driver!"
+msgstr "Printer drayveriga buyruq yuborib bölmadi!"
+
+#: src/libkcups/KCupsRequest.cpp:546
+#, kde-format
+msgid "Failed to invoke method: %1"
+msgstr "Metodni çaqiriş muvaffaqiyatsiz böldi: %1"
+
+#: src/libkcups/PPDModel.cpp:86
+#, kde-format
+msgid "Empty ppd model"
+msgstr "Böş ppd modeli"
+
+#: src/libkcups/PrinterModel.cpp:192
+#, kde-format
+msgid "Printers"
+msgstr "Printerlar"
+
+#: src/libkcups/PrinterModel.cpp:390
+#, kde-format
+msgid "Idle"
+msgstr "Böş"
+
+#: src/libkcups/PrinterModel.cpp:390
+#, kde-format
+msgid "Idle, rejecting jobs"
+msgstr "Böş turibdi, vazifalarni rad etmoqda"
+
+#: src/libkcups/PrinterModel.cpp:392
+#, kde-format
+msgid "Idle - '%1'"
+msgstr "Böş - '%1'"
+
+#: src/libkcups/PrinterModel.cpp:392
+#, kde-format
+msgid "Idle, rejecting jobs - '%1'"
+msgstr "Böş, vazifalarni rad etmoqda - '%1'"
+
+#: src/libkcups/PrinterModel.cpp:396
+#, kde-format
+msgid "In use"
+msgstr "Foydalanilmoqda"
+
+#: src/libkcups/PrinterModel.cpp:398
+#, kde-format
+msgid "In use - '%1'"
+msgstr "Band - '%1'"
+
+#: src/libkcups/PrinterModel.cpp:402
+#, kde-format
+msgid "Paused"
+msgstr "Pauzada"
+
+#: src/libkcups/PrinterModel.cpp:402
+#, kde-format
+msgid "Paused, rejecting jobs"
+msgstr "Pauzada, vazifalarni rad etmoqda"
+
+#: src/libkcups/PrinterModel.cpp:404
+#, kde-format
+msgid "Paused - '%1'"
+msgstr "Töxtatilgan - '%1'"
+
+#: src/libkcups/PrinterModel.cpp:404
+#, kde-format
+msgid "Paused, rejecting jobs - '%1'"
+msgstr "Töxtatilgan, vazifalarni rad etmoqda - '%1'"
+
+#: src/libkcups/PrinterModel.cpp:408
+#, kde-format
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: src/libkcups/PrinterModel.cpp:410
+#, kde-format
+msgid "Unknown - '%1'"
+msgstr "Nomaʼlum - '%1'"
+
+#: src/print-queue/main.cpp:39
+#, kde-format
+msgctxt "@info:credit"
+msgid "Plasma Print Queue Manager"
+msgstr "Plasma çop etiş navbati boşqaruvçisi"
+
+#: src/print-queue/main.cpp:41
+#, kde-format
+msgctxt "@info:credit"
+msgid "Manage printer job queues"
+msgstr "Printer vazifalari navbatlarini boşqariş"
+
+#: src/print-queue/main.cpp:43
+#, kde-format
+msgid "© KDE Community"
+msgstr "© KDE Hamjamiyati"
+
+#: src/print-queue/main.cpp:48
+#, kde-format
+msgctxt "@info:credit"
+msgid "Mike Noe"
+msgstr "Mike Noe"
+
+#: src/print-queue/main.cpp:48
+#, kde-format
+msgctxt "@info:credit"
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: src/print-queue/main.cpp:49
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: src/print-queue/main.cpp:49
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: src/print-queue/main.cpp:62
+#, kde-format
+msgid "Show printer queue"
+msgstr "Printer navbatini körsatiş"
+
+#: src/print-queue/PrintQueue.cpp:88
+#, kde-format
+msgid "Enter credentials to print from <b>%1</b>"
+msgstr "<b>%1</b> dan çop etiş uçun hisob maʼlumotlarini kiriting"

@@ -50,6 +50,7 @@
                 "Name[ta]": "டேனியல் நிக்கோலெட்டி",
                 "Name[tr]": "Daniel Nicoletti",
                 "Name[uk]": "Daniel Nicoletti",
+                "Name[uz]": "Daniel Nicoletti",
                 "Name[zh_CN]": "Daniel Nicoletti",
                 "Name[zh_TW]": "Daniel Nicoletti"
             }
@@ -105,6 +106,7 @@
         "Description[tr]": "Yazdırma işlerini listeleyin ve bunları yönetin",
         "Description[ug]": "بېسىش ۋەزىپە تىزىمىنى كۆرسىتىدۇ ۋە باشقۇرىدۇ",
         "Description[uk]": "Показ списку завдань і керування ними",
+        "Description[uz]": "Çop etiş vazifalari röyxati va ularni boşqariş",
         "Description[zh_CN]": "显示和管理打印任务",
         "Description[zh_TW]": "列出列印工作並管理它們",
         "EnabledByDefault": true,
@@ -172,6 +174,7 @@
         "Name[tr]": "Yazıcılar",
         "Name[ug]": "باسقۇ",
         "Name[uk]": "Принтери",
+        "Name[uz]": "Printerlar",
         "Name[zh_CN]": "打印机",
         "Name[zh_TW]": "印表機",
         "Version": "0.3",

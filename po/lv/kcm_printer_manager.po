@@ -67,7 +67,7 @@ msgstr "Servera iestatījumi nav saglabāti: (%1): %2"
 #, kde-format
 msgctxt "@info"
 msgid "Fatal Save Server Settings: (%1): %2"
-msgstr "Fatāla servera saglabāšanas iestatījumu kļūda: (%1): %2"
+msgstr "Fatāla kļūda, saglabājot servera iestatījumus: (%1): %2"
 
 #: scpinstaller.cpp:71
 #, kde-format
@@ -78,14 +78,14 @@ msgid ""
 "properly."
 msgstr ""
 "Instalācijas kļūda (pakotne: %1)\n"
-"Pārbaudiet autentifikācijas ierakstīšanās datus un pārliecinieties, ka "
-"„PackageKit“ ir atbilstoši ieinstalēts."
+"Pārbaudiet autentifikācijas datus un pārliecinieties, ka „PackageKit“ ir "
+"pareizi instalēts."
 
 #: ui/components/AddressExamples.qml:26
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Example Addresses"
-msgstr "Adreses piemērs"
+msgstr "Adrešu piemēri"
 
 #: ui/components/BaseDevice.qml:86
 #, kde-format
@@ -151,7 +151,7 @@ msgstr "Rindprintera dēmona (LPD) protokols"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Enter the address of the LPD device"
-msgstr "Norādīt LPD ierīces adresi"
+msgstr "Norādiet LPD ierīces adresi"
 
 #: ui/components/Lpd.qml:63
 #, kde-format
@@ -206,7 +206,7 @@ msgstr "CUPS pieprasījuma kļūda (%1): %2"
 #, kde-format
 msgctxt "@action:button"
 msgid "Select Printer…"
-msgstr "Atlasiet printeri…"
+msgstr "Atlasīt printeri…"
 
 #: ui/components/ManualUri.qml:93
 #, kde-kuit-format
@@ -217,8 +217,8 @@ msgid ""
 "choose <interface>Search</interface>."
 msgstr ""
 "Ja zināt printera adresi, ierakstiet to un spiediet <interface>Turpināt</"
-"interface>. Ja printeris ir pieslēgts attālai ierīcei, ierakstiet šo adresi "
-"un spiediet <interface>Meklēt</interface>."
+"interface>. Ja printeris ir pieslēgts attālam resursdatoram, ierakstiet šo "
+"adresi un spiediet <interface>Meklēt</interface>."
 
 #: ui/components/Smb.qml:16
 #, kde-format
@@ -327,7 +327,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Choose a manual configuration option from the list"
-msgstr "Izvēlēties manuālās konfigurācijas opciju no saraksta"
+msgstr "Izvēlieties manuālās konfigurācijas opciju no saraksta"
 
 #: ui/Global.qml:17
 #, kde-format
@@ -356,7 +356,7 @@ msgstr "Pielietot"
 #: ui/Global.qml:89
 #, kde-format
 msgid "Please wait while the CUPS server restarts"
-msgstr "Uzgaidiet līdz pārstartējas CUPS serveris"
+msgstr "Uzgaidiet, līdz CUPS serveris pārstartējas"
 
 #: ui/Global.qml:127
 #, kde-format
@@ -410,7 +410,7 @@ msgstr "Instalē…"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Report this issue to %1"
-msgstr "Ziņot par šo problēmu uz „%1“"
+msgstr "Ziņojiet par šo problēmu: %1"
 
 #: ui/main.qml:38
 #, kde-format
@@ -580,7 +580,7 @@ msgstr "Saglabāt"
 #: ui/MakeModel.qml:166
 #, kde-format
 msgid "Select a PostScript Printer Description (PPD) file"
-msgstr "Atlasiet „PostScript“ printera apraksta (PDD) datni"
+msgstr "Atlasiet „PostScript“ printera apraksta (PPD) datni"
 
 #: ui/MakeModel.qml:173
 #, kde-format
@@ -609,7 +609,7 @@ msgstr "PPD datne:"
 #, kde-format
 msgctxt "@action:button"
 msgid "Select PPD File…"
-msgstr "Atlasīt PDD datni…"
+msgstr "Atlasīt PPD datni…"
 
 #: ui/MakeModel.qml:363
 #, kde-format
@@ -813,7 +813,7 @@ msgstr "Savienojums:"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Member Printers:"
-msgstr "Dalībnieka printeri:"
+msgstr "Grupas printeri:"
 
 #: ui/PrinterSettings.qml:667
 #, kde-format

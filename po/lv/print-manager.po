@@ -28,7 +28,7 @@ msgstr "Papīra iestatījumi"
 #: src/configure-printer/ConfigureDialog.cpp:105
 #, kde-format
 msgid "Banners, Policies and Allowed Users"
-msgstr "Karogi, politikas un atļautie lietotāji"
+msgstr "Titullapas, politikas un atļautie lietotāji"
 
 #: src/configure-printer/ConfigureDialog.cpp:182
 #, kde-format
@@ -62,12 +62,12 @@ msgstr "(C) 2010—2018 Daniel Nicoletti"
 #: src/configure-printer/main.cpp:31
 #, kde-format
 msgid "Port to Qt 5 / Plasma 5"
-msgstr "Ports uz „Qt 5“ / „Plasma 5“"
+msgstr "Pārnešana uz „Qt 5“ / „Plasma 5“"
 
 #: src/configure-printer/main.cpp:32
 #, kde-format
 msgid "Port to Qt 6 / Plasma 6"
-msgstr "Ports uz „Qt 6“ / „Plasma 6“"
+msgstr "Pārnešana uz „Qt 6“ / „Plasma 6“"
 
 #: src/configure-printer/main.cpp:39
 #, kde-format
@@ -143,19 +143,19 @@ msgstr "Neklasificēts"
 #: src/configure-printer/PrinterBehavior.ui:20
 #, kde-format
 msgid "Banners"
-msgstr "Karogi"
+msgstr "Titullapas"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/configure-printer/PrinterBehavior.ui:26
 #, kde-format
 msgid "Starting Banner:"
-msgstr "Sākuma karogs:"
+msgstr "Sākuma titullapa:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: src/configure-printer/PrinterBehavior.ui:46
 #, kde-format
 msgid "Ending Banner:"
-msgstr "Beigu karogs:"
+msgstr "Beigu titullapa:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, PoliciesGB)
 #: src/configure-printer/PrinterBehavior.ui:81
@@ -253,7 +253,7 @@ msgstr "Servera iestatījumi nav saglabāti: (%1): %2"
 #, kde-format
 msgctxt "@info"
 msgid "Fatal Save Server Settings: (%1): %2"
-msgstr "Fatāla servera saglabāšanas iestatījumu kļūda: (%1): %2"
+msgstr "Fatāla kļūda, saglabājot servera iestatījumus: (%1): %2"
 
 #: src/kcm/scpinstaller.cpp:71
 #, kde-format
@@ -264,8 +264,8 @@ msgid ""
 "properly."
 msgstr ""
 "Instalācijas kļūda (pakotne: %1)\n"
-"Pārbaudiet autentifikācijas ierakstīšanās datus un pārliecinieties, ka "
-"„PackageKit“ ir atbilstoši ieinstalēts."
+"Pārbaudiet autentifikācijas datus un pārliecinieties, ka „PackageKit“ ir "
+"pareizi instalēts."
 
 #: src/kded/CupsWatcher.cpp:55
 #, kde-format
@@ -495,7 +495,7 @@ msgstr "Caur „Bluetooth“ ir pievienots printeris"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Local printer detected by the Hardware Abstraction Layer (HAL)"
-msgstr "Aparatūras abstrakcijas slānis (HAL)"
+msgstr "Lokāls printeris, ko atklājis aparatūras abstrakcijas slānis (HAL)"
 
 #: src/libkcups/DevicesModel.cpp:126
 #, kde-format
@@ -652,7 +652,7 @@ msgstr "Gaida"
 #: src/libkcups/JobModel.cpp:446
 #, kde-format
 msgid "On hold"
-msgstr "Uzgaida"
+msgstr "Aizturēts"
 
 #: src/libkcups/JobModel.cpp:448
 #, kde-format
@@ -696,7 +696,7 @@ msgctxt ""
 "@info:usagetip The name and type of the ink cartridge and percent ink "
 "remaining"
 msgid "%1 (%2) appears to be low (%3% remaining)."
-msgstr "%1 (%2) izskatās, ka sāk beigties (atlikuši %3 %)."
+msgstr "%1 (%2), šķiet, drīz beigsies (atlikuši %3 %)."
 
 #: src/libkcups/KCupsPrinter.cpp:157
 #, kde-format
@@ -729,7 +729,7 @@ msgstr "Testa lapa"
 #: src/libkcups/KCupsRequest.cpp:418
 #, kde-format
 msgid "Unable to send command to printer driver!"
-msgstr "Neizdodas printerim nosūtīt drukāšanas komandu!"
+msgstr "Neizdodas nosūtīt komandu printera draiverim!"
 
 #: src/libkcups/KCupsRequest.cpp:546
 #, kde-format
@@ -764,7 +764,7 @@ msgstr "Dīkstāve — „%1“"
 #: src/libkcups/PrinterModel.cpp:392
 #, kde-format
 msgid "Idle, rejecting jobs - '%1'"
-msgstr "Dīkstāve, noraidīti darbi — „%1“"
+msgstr "Dīkstāve, noraida darbus — „%1“"
 
 #: src/libkcups/PrinterModel.cpp:396
 #, kde-format

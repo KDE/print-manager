@@ -127,7 +127,7 @@ msgstr "Vai atcelt visus aktīvos drukāšanas darbus?"
 #, kde-format
 msgctxt "@info:status Print jobs not found in the print queue"
 msgid "The print queue is empty"
-msgstr "Drukas ierīces rinda ir tukša"
+msgstr "Drukāšanas rinda ir tukša"
 
 #: qml/JobView.qml:158
 #, kde-format
@@ -159,7 +159,7 @@ msgstr "Atbrīvot"
 #, kde-format
 msgctxt "@action:button This action reprints the job"
 msgid "Reprint"
-msgstr "Pārprintēt"
+msgstr "Drukāt vēlreiz"
 
 #: qml/JobView.qml:289
 #, kde-format

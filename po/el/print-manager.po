@@ -3,7 +3,7 @@
 #
 # Αντώνης Γέραλης <capoiosct@gmail.com>, 2012, 2013.
 # Dimitris Kardarakos <dimkard@gmail.com>, 2015.
-# Long Run <pvidalis@gmail.com>, 2018.
+# SPDX-FileCopyrightText: 2018, 2026 Long Run <pvidalis@gmail.com>
 # Stelios <sstavra@gmail.com>, 2019, 2020.
 # SPDX-FileCopyrightText: 2024 Antonis Geralis <capoiosct@gmail.com>
 msgid ""
@@ -11,22 +11,21 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-16 00:50+0000\n"
-"PO-Revision-Date: 2024-09-19 16:37+0300\n"
-"Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
+"PO-Revision-Date: 2026-12-15 21:01+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.08.1\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #: src/configure-printer/ConfigureDialog.cpp:96
 #: src/configure-printer/ConfigureDialog.cpp:97
-#, fuzzy, kde-format
-#| msgid "Print settings"
+#, kde-format
 msgid "Media Settings"
-msgstr "Ρυθμίσεις εκτύπωσης"
+msgstr "Ρυθμίσεις μέσων εκτύπωσης"
 
 #: src/configure-printer/ConfigureDialog.cpp:104
 #: src/configure-printer/ConfigureDialog.cpp:105
@@ -44,7 +43,7 @@ msgstr ""
 "Θέλετε να τις αποθηκεύσετε;"
 
 #: src/configure-printer/ConfigureDialog.cpp:184
-#, fuzzy, kde-format
+#, kde-format
 msgid "Save"
 msgstr "Αποθήκευση"
 
@@ -69,10 +68,9 @@ msgid "Port to Qt 5 / Plasma 5"
 msgstr "Μεταφορά σε Qt 5 / Plasma 5"
 
 #: src/configure-printer/main.cpp:32
-#, fuzzy, kde-format
-#| msgid "Port to Qt 5 / Plasma 5"
+#, kde-format
 msgid "Port to Qt 6 / Plasma 6"
-msgstr "Μεταφορά σε Qt 5 / Plasma 5"
+msgstr "Μεταφορά σε Qt 6 / Plasma 6"
 
 #: src/configure-printer/main.cpp:39
 #, kde-format
@@ -215,60 +213,54 @@ msgid "Add a new printer"
 msgstr "Προσθήκη νέου εκτυπωτή"
 
 #: src/kcm/printermanager.cpp:102
-#, fuzzy, kde-format
-#| msgid "Add a new printer"
+#, kde-format
 msgid "Add a new printer group"
-msgstr "Προσθήκη νέου εκτυπωτή"
+msgstr "Προσθήκη νέας ομάδας εκτυπωτών"
 
 #: src/kcm/printermanager.cpp:104 src/kcm/printermanager.cpp:106
-#, fuzzy, kde-format
-#| msgid "Configure printer"
+#, kde-format
 msgid "Configure a printer"
 msgstr "Διαμόρφωση εκτυπωτή"
 
 #: src/kcm/printermanager.cpp:325
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@list:item"
 msgid "IPP Everywhere™"
 msgstr "IPP Everywhere™"
 
 #: src/kcm/printermanager.cpp:352
-#, fuzzy, kde-format
-#| msgid "Driver:"
+#, kde-format
 msgctxt "@list:item"
 msgid "Driverless"
-msgstr "Οδηγός:"
+msgstr "Χωρίς οδηγό"
 
 #: src/kcm/printermanager.cpp:355
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@list:item"
 msgid "PPD File"
 msgstr "Αρχείο PPD"
 
 #: src/kcm/printermanager.cpp:397
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Failed to get server settings"
+#, kde-format
 msgctxt "@info"
 msgid "Failed to get server settings: %1"
 msgstr "Αποτυχία λήψης ρυθμίσεων διακομιστή: %1"
 
 #: src/kcm/printermanager.cpp:434
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info"
 msgid "Server Settings Not Saved: (%1): %2"
 msgstr "Οι ρυθμίσεις διακομιστή δεν αποθηκεύτηκαν: (%1): %2"
 
 #: src/kcm/printermanager.cpp:441
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Failed to get server settings"
+#, kde-format
 msgctxt "@info"
 msgid "Fatal Save Server Settings: (%1): %2"
-msgstr "Κρίσιμο σφάλμα αποθήκευσης ρυθμίσεων διακομιστή: (%1): %2"
+msgstr ""
+"Κρίσιμο σφάλμα κατά την αποθήκευση των ρυθμίσεων του διακομιστή: (%1): %2"
 
 #: src/kcm/scpinstaller.cpp:71
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Install Error (package: %1)\n"
@@ -286,65 +278,58 @@ msgid ""
 "%1\n"
 "The print job will complete when the printer becomes available."
 msgstr ""
+"%1\n"
+"Η εργασία εκτύπωσης θα ολοκληρωθεί όταν ο εκτυπωτής γίνει διαθέσιμος."
 
 #: src/kded/CupsWatcher.cpp:59
-#, fuzzy, kde-format
-#| msgid "Resume Printer"
+#, kde-format
 msgctxt "@action:button Prompt to resume printer"
 msgid "Resume Printer"
-msgstr "Συνέχεια εκτυπωτή"
+msgstr "Συνέχιση εκτύπωσης"
 
 #: src/kded/CupsWatcher.cpp:89
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button check printer ink levels"
 msgid "Check Levels…"
 msgstr "Έλεγχος επιπέδων…"
 
 #: src/kded/NewPrinterNotification.cpp:100
-#, fuzzy, kde-format
-#| msgid "The New Printer was Added"
+#, kde-format
 msgid "The New Printer was added"
 msgstr "Ο νέος εκτυπωτής προστέθηκε"
 
 #: src/kded/NewPrinterNotification.cpp:102
-#, fuzzy, kde-format
-#| msgid "The New Printer is Missing Drivers"
+#, kde-format
 msgid "The New Printer might have a driver problem"
-msgstr "Λείπουν οδηγοί για τον νέο εκτυπωτή"
+msgstr "Ενδέχεται να υπάρχει πρόβλημα με τον οδηγό του νέου εκτυπωτή"
 
 #: src/kded/NewPrinterNotification.cpp:150
-#, fuzzy, kde-format
-#| msgid "Print queue is empty"
+#, kde-format
 msgid "Printer queue was not created"
-msgstr "Η ουρά αναμονής είναι κενή"
+msgstr "Δεν δημιουργήθηκε η ουρά εκτύπωσης"
 
 #: src/kded/NewPrinterNotification.cpp:152
-#, fuzzy, kde-format
-#| msgid "No printer driver for %1 %2."
+#, kde-format
 msgid "Printer driver not found for %1 %2"
 msgstr "Δεν υπάρχει οδηγός για τον εκτυπωτή %1 %2."
 
 #: src/kded/NewPrinterNotification.cpp:154
-#, fuzzy, kde-format
-#| msgid "No printer driver for %1."
+#, kde-format
 msgid "Printer driver not found for %1"
 msgstr "Δεν υπάρχει οδηγός για τον εκτυπωτή %1."
 
 #: src/kded/NewPrinterNotification.cpp:156
-#, fuzzy, kde-format
-#| msgid "No driver for this printer."
+#, kde-format
 msgid "Printer driver not found for this printer"
 msgstr "Δεν υπάρχει οδηγός για αυτόν τον εκτυπωτή."
 
 #: src/kded/NewPrinterNotification.cpp:158
-#, fuzzy, kde-format
-#| msgid "Add Printer"
+#, kde-format
 msgid "Add Printer…"
-msgstr "Προσθήκη εκτυπωτή"
+msgstr "Προσθήκη εκτυπωτή…"
 
 #: src/kded/NewPrinterNotification.cpp:215
-#, fuzzy, kde-format
-#| msgid "'%1' has been added, please check its driver."
+#, kde-format
 msgid "'%1' has been added, please check its driver"
 msgstr "Ο εκτυπωτής '%1' προστέθηκε, παρακαλώ ελέγξτε τον οδηγό του."
 
@@ -355,8 +340,7 @@ msgid "Configure"
 msgstr "Διαμόρφωση"
 
 #: src/kded/NewPrinterNotification.cpp:221
-#, fuzzy, kde-format
-#| msgid "'%1' has been added, using the '%2' driver."
+#, kde-format
 msgid "'%1' has been added, using the '%2' driver"
 msgstr "Ο εκτυπωτής '%1' προστέθηκε, γίνεται χρήση του οδηγού '%2'."
 
@@ -367,8 +351,7 @@ msgid "Print test page"
 msgstr "Εκτύπωση δοκιμαστικής σελίδας"
 
 #: src/kded/NewPrinterNotification.cpp:228
-#, fuzzy, kde-format
-#| msgid "Choose &the driver from the list"
+#, kde-format
 msgid "Check driver"
 msgstr "Έλεγχος οδηγού"
 
@@ -400,12 +383,10 @@ msgid "Clean Print Heads"
 msgstr "Καθαρισμός κεφαλών εκτύπωσης"
 
 #: src/libkcups/DevicesModel.cpp:51
-#, fuzzy, kde-format
-#| msgctxt "@item"
-#| msgid "Manual URI"
+#, kde-format
 msgctxt "@item"
 msgid "Manual Config"
-msgstr "Χειροκίνητο URI"
+msgstr "Χειροκίνητη διαμόρφωση"
 
 #: src/libkcups/DevicesModel.cpp:63
 #, kde-format
@@ -521,35 +502,30 @@ msgid "Local printer detected by the Hardware Abstraction Layer (HAL)"
 msgstr "Τοπικός εκτυπωτής ανιχνευμένος από το Hardware Abstraction Layer (HAL)"
 
 #: src/libkcups/DevicesModel.cpp:126
-#, fuzzy, kde-format
-#| msgid ""
-#| "HPLIP software driving a fax machine, or the fax function of a multi-"
-#| "function device."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "HPLIP software driving a fax machine, or the fax function of a multi-"
 "function device"
-msgstr "Λογισμικό HPLIP για οδήγηση φαξ ή λειτουργία φαξ ενός πολυμηχανήματος."
+msgstr ""
+"Λογισμικό HPLIP για τον έλεγχο συσκευής φαξ ή της λειτουργίας φαξ ενός "
+"πολυμηχανήματος"
 
 #: src/libkcups/DevicesModel.cpp:127
-#, fuzzy, kde-format
-#| msgid ""
-#| "HPLIP software driving a printer, or the printer function of a multi-"
-#| "function device."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "HPLIP software driving a printer, or the printer function of a multi-"
 "function device"
 msgstr ""
-"Λογισμικό HPLIP για οδήγηση εκτυπωτή ή λειτουργία εκτύπωσης ενός "
-"πολυμηχανήματος."
+"Λογισμικό HPLIP για τον έλεγχο εκτυπωτή ή της λειτουργίας εκτύπωσης ενός "
+"πολυμηχανήματος"
 
 #: src/libkcups/DevicesModel.cpp:128
-#, fuzzy, kde-format
-#| msgid "IPP network printer via DNS-SD"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "IPP Network printer via IPP"
-msgstr "Δικτυακός εκτυπωτής IPP μέσω DNS-SD"
+msgstr "Δικτυακός εκτυπωτής IPP μέσω IPP"
 
 #: src/libkcups/DevicesModel.cpp:129
 #, kde-format
@@ -659,13 +635,13 @@ msgid "From Hostname"
 msgstr "Από όνομα υπολογιστή"
 
 #: src/libkcups/JobModel.cpp:167
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:progress The job name (%1) and the printer name (%2)"
 msgid "Processing\t%1 [%2]"
 msgstr "Επεξεργασία\t%1 [%2]"
 
 #: src/libkcups/JobModel.cpp:233
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@info:status The processing detail message (%1), the job name (%2) and the "
 "printer name (%3)"
@@ -713,13 +689,13 @@ msgid "Wrong username or password"
 msgstr "Εσφαλμένο όνομα ή κωδικός"
 
 #: src/libkcups/KCupsPrinter.cpp:147
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:usagetip The name and type of the ink cartridge"
 msgid "%1 (%2) appears to be empty."
 msgstr "Το %1 (%2) φαίνεται άδειο."
 
 #: src/libkcups/KCupsPrinter.cpp:150
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@info:usagetip The name and type of the ink cartridge and percent ink "
 "remaining"
@@ -727,7 +703,7 @@ msgid "%1 (%2) appears to be low (%3% remaining)."
 msgstr "Το %1 (%2) φαίνεται να τελειώνει (απομένει %3%)."
 
 #: src/libkcups/KCupsPrinter.cpp:157
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@info:usagetip The name, type, and percentage full of the waste receptacle"
 msgid "%1 (%2) is almost full (%3%)"
@@ -737,7 +713,7 @@ msgstr "Το %1 (%2) είναι σχεδόν γεμάτο (%3%)"
 #, kde-format
 msgctxt "@info:status"
 msgid "The printer is paused or stopped."
-msgstr ""
+msgstr "Ο εκτυπωτής βρίσκεται σε παύση ή έχει σταματήσει."
 
 #: src/libkcups/KCupsRequest.cpp:31
 #, kde-format
@@ -765,9 +741,9 @@ msgid "Failed to invoke method: %1"
 msgstr "Απέτυχε  η κλήση της μεθόδου: %1"
 
 #: src/libkcups/PPDModel.cpp:86
-#, fuzzy, kde-format
+#, kde-format
 msgid "Empty ppd model"
-msgstr "Κενό μοντέλο ppd"
+msgstr "Κενό μοντέλο PPD"
 
 #: src/libkcups/PrinterModel.cpp:192
 #, kde-format
@@ -835,31 +811,30 @@ msgid "Unknown - '%1'"
 msgstr "Άγνωστη - '%1'"
 
 #: src/print-queue/main.cpp:39
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:credit"
 msgid "Plasma Print Queue Manager"
 msgstr "Διαχείριση ουράς εκτύπωσης Plasma"
 
 #: src/print-queue/main.cpp:41
-#, fuzzy, kde-format
-#| msgid "Show printer queue(s)"
+#, kde-format
 msgctxt "@info:credit"
 msgid "Manage printer job queues"
-msgstr "Εμφάνιση λίστας (λιστών) αναμονής εκτυπωτή"
+msgstr "Διαχείριση ουρών εκτύπωσης"
 
 #: src/print-queue/main.cpp:43
-#, fuzzy, kde-format
+#, kde-format
 msgid "© KDE Community"
 msgstr "© Κοινότητα KDE"
 
 #: src/print-queue/main.cpp:48
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:credit"
 msgid "Mike Noe"
 msgstr "Mike Noe"
 
 #: src/print-queue/main.cpp:48
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:credit"
 msgid "Developer"
 msgstr "Προγραμματιστής"
@@ -877,10 +852,9 @@ msgid "Your emails"
 msgstr "pvidalis@gmail.com, capoiosct@gmail.com"
 
 #: src/print-queue/main.cpp:62
-#, fuzzy, kde-format
-#| msgid "Show printer queue(s)"
+#, kde-format
 msgid "Show printer queue"
-msgstr "Εμφάνιση λίστας (λιστών) αναμονής εκτυπωτή"
+msgstr "Εμφάνιση ουράς εκτύπωσης"
 
 #: src/print-queue/PrintQueue.cpp:88
 #, kde-format

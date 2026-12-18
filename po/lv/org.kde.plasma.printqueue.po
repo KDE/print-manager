@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the print-manager package.
 #
 # SPDX-FileCopyrightText: 2026 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: print-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-18 00:47+0000\n"
-"PO-Revision-Date: 2026-10-15 14:26+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -274,7 +275,7 @@ msgstr "Iestatīt printeri…"
 #, kde-format
 msgctxt "@info:status"
 msgid "Printing services not available"
-msgstr "Nav pieejami drukāšanas servisi"
+msgstr "Nav pieejami drukāšanas pakalpojumi"
 
 #: qml/NotAvailablePage.qml:42
 #, kde-format
@@ -284,14 +285,14 @@ msgid ""
 "Verify that the CUPS system service is active or check: <a href=\"%1\">%2 "
 "Support</a>"
 msgstr ""
-"Pārbaudiet, vai ir aktīvs CUPS sistēmas serviss vai apskatiet: <a href="
+"Pārbaudiet, vai ir aktīvs CUPS sistēmas pakalpojums vai apskatiet: <a href="
 "\"%1\">„%2“ atbalsts</a>"
 
 #: qml/NotAvailablePage.qml:52
 #, kde-format
 msgctxt "@info:status"
 msgid "Unknown error condition with printing services"
-msgstr "Nezināma kļūda drukāšanas servisos"
+msgstr "Nezināma kļūda drukāšanas pakalpojumos"
 
 #: qml/NotAvailablePage.qml:53
 #, kde-format

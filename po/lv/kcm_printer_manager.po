@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the print-manager package.
 #
 # SPDX-FileCopyrightText: 2025-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: print-manager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-12 18:30+0000\n"
-"PO-Revision-Date: 2026-11-20 15:15+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -283,7 +284,7 @@ msgstr "Iestatīt savienojumu ar printeri"
 #, kde-format
 msgctxt "@action:button"
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: ui/FindPrinter.qml:142
 #, kde-format
@@ -318,10 +319,10 @@ msgid ""
 "discovery requires this system’s firewall to allow through the “mdns” "
 "service, or be disabled."
 msgstr ""
-"Klikšķiniet uz <interface>Pārlādēt</interface>, lai mēģinātu vēlreiz, vai "
-"sarakstā izvēlieties manuālas konfigurācijas opciju.<nl/><nl/>Ievērībai: "
+"Klikšķiniet uz <interface>Atsvaidzināt</interface>, lai mēģinātu vēlreiz, "
+"vai sarakstā izvēlieties manuālas konfigurācijas opciju.<nl/><nl/>Ievērībai: "
 "automātiskai drukas iekārtas atklāšanai nepieciešams, lai sistēmas "
-"ugunsmūris nebloķētu „mdns“ servisu (vai ugunsmūris ir jāizslēdz)."
+"ugunsmūris nebloķētu „mdns“ pakalpojumu (vai ugunsmūris ir jāizslēdz)."
 
 #: ui/FindPrinter.qml:238
 #, kde-format
@@ -351,7 +352,7 @@ msgstr "Atiestatīt"
 #, kde-format
 msgctxt "@action:button Apply new settings"
 msgid "Apply"
-msgstr "Pielietot"
+msgstr "Lietot"
 
 #: ui/Global.qml:89
 #, kde-format
@@ -496,7 +497,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:status"
 msgid "Printing services not available"
-msgstr "Nav pieejami drukāšanas servisi"
+msgstr "Nav pieejami drukāšanas pakalpojumi"
 
 #: ui/main.qml:277
 #, kde-kuit-format
@@ -506,7 +507,8 @@ msgid ""
 "verify that the CUPS system service is active."
 msgstr ""
 "Lai pārbaudītu iestatījumus, klikšķiniet uz <interface>Konfigurēt drukas "
-"serveri…</interface> vai arī pārbaudiet, vai sistēmas CUPS serviss ir aktīvs."
+"serveri…</interface> vai arī pārbaudiet, vai sistēmas CUPS pakalpojums ir "
+"aktīvs."
 
 #: ui/main.qml:317
 #, kde-format
@@ -665,7 +667,7 @@ msgstr "Pievienot"
 #, kde-format
 msgctxt "@action:button Apply changes"
 msgid "Apply"
-msgstr "Pielietot"
+msgstr "Lietot"
 
 #: ui/PrinterSettings.qml:113
 #, kde-format
